@@ -48,6 +48,6 @@ Then scan the QR code with the **Expo Go** app on your phone (same Wi-Fi as your
 ## Deliverables
 
 - `App.js` — the complete app
-- `ANSWERS.md` — written answers to Q1–Q3
+- `Ong-answers.md` — written answers to Q1–Q3
 - Screenshots: take them on your phone (default screen, dark mode on, alert dialog)
 - Push this folder to your GitHub repository
